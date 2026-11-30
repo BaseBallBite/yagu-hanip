@@ -4,7 +4,7 @@
 
 # 야구한입 ⚾
 
-**"공을 안 잡았는데 왜 아웃이에요?"**
+**"공을 안 잡았는데 왜 아웃이에요?"** <br>
 야구를 몰라도 **🤔 왜?** 버튼 한 번으로 방금 장면을 이해하는 AI 해설 서비스
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
