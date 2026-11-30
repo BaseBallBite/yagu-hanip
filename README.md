@@ -142,7 +142,7 @@ docs/            API 문서
 | 이름 | 역할 | 맡은 일 |
 |---|---|---|
 | [@statdusthub](https://github.com/statdusthub) | PM · AI | 사전 카드 198장, 상태 규칙·카드 대조, KLUE 검증 모델, Qwen QLoRA, 질문 칩, 해설 평가 설계 |
-| [@yoonkyeong07](https://github.com/YOONKYEONG07) | AI | 하이라이트 전광판 읽기·기록 대조·장면 표·평가, 해설 생성 파이프라인·기본 검증기, 저장소 운영 |
+| [@yoonkyeong07](https://github.com/YOONKYEONG07) | AI | 하이라이트 전광판 읽기·기록 대조·장면 표·평가, 해설 생성 파이프라인·기본 검증기 |
 | [@yogurr](https://github.com/yogurr) | Backend | 시즌 데이터 수집·정규화, 투구 연결, 근거 조회, 해설 API |
 | [@nioyh](https://github.com/nioyh) | Backend | 상태 복원, 플레이 사실(F)·유형 태그, 경기 DB, 조회 API |
 | [@geunrryeong](https://github.com/geunrryeong) | Frontend | 웹 서비스, 해설 근거 시각화, 하이라이트 영상 동기화, 사전 화면 |
