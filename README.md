@@ -18,8 +18,11 @@
 
 </div>
 
-<!-- TODO: 시연 GIF 또는 스크린샷 (예: docs/images/demo.gif) -->
-<!-- <p align="center"><img src="docs/images/demo.gif" width="720" /></p> -->
+<p align="center">
+  <img src="docs/ai-explanation.png" width="32%" />
+  <img src="docs/highlight.png" width="32%" />
+  <img src="docs/dictionary.png" width="32%" />
+</p>
 
 ---
 
